@@ -21,3 +21,18 @@ commit;
 
 select * from tblUser;
 
+create table tblBoard (
+    seq number primary key ,
+    subject varchar2(1000) not null ,
+    content varchar2(2000) not null ,
+    regdate date default  sysdate not null ,
+    id varchar2(50) not null references tblUser(id)
+);
+create sequence seqBoard;
+
+commit;
+
+insert into tblBoard values ( seqBoard.nextval,'게시판입니다.','내용입니다',default,'hong');
+commit;
+
+select *

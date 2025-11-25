@@ -4,7 +4,7 @@
   "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
   
 <!-- XML Mapper -->
-<mapper namespace="com.test.project.mapper.MemberMapper">
+<mapper namespace="com.project.trip.mapper.MemberMapper">
 
 	<select id="get" parameterType="String" resultType="udto">
 		

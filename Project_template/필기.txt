@@ -71,4 +71,28 @@ AJAX > REST Controller
 - views > content > "member" > "add.jsp"(회원가입)
 							> "login.jsp(로그인)
 
-- views > inc > "header.jsp"						
+- views > inc > "header.jsp"	
+
+-com.test.project.controller > "BoardController.java"
+-com.test.project.mapper > "BoardMapper.java"(I)
+						 > "BoardMapper.xml" //resources 폴더에
+-com.test.project.model >"BoardDTO.java"
+
+-views > content > "board" > "list.jsp"
+						   > "view.jsp"
+						   > "add.jsp"											
+						   > "edit.jsp"											
+						   > "del.jsp"		
+						   
+						   
+게시판 정책
+- 익명 사용자 
+	- list.do(o)
+	- view.do(o)
+	- add.do(x)						 									
+	- edit.do(x)						 									
+	- del.do(x)	
+	
+- 회원
+	- 내가 쓴글 > edit,del
+						 									
